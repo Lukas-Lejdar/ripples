@@ -1,0 +1,15 @@
+# Large recordings and downloaded archives
+*.nix
+*.zip
+
+# Python and Jupyter local files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Local credentials and operating-system files
+.env
+.env.*
+.DS_Store
